@@ -27,7 +27,7 @@
         </ul>
 
         <div class="top-btn">
-            <a href="#" class="nav-btn">Join Us</a>
+            <a href="#plans" class="nav-btn">Join Us</a>
         </div>
     </header>
 
@@ -42,7 +42,7 @@
 
            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.laboriosam magni quia magnam nemo veritatis delecuts?</p>
  
-           <a href="#" class="btn">Join Us</a>
+           <a href="#plans" class="btn">Join Us</a>
 
     </div>
 
@@ -135,7 +135,7 @@
                 <li>Smart Workout Plan</li>
                 <li>AT Home Workout</li>
              </ul>
-             <a href="#">
+             <a href="#" class="join-btn" data-plan="BASIC Plan - ₹800/month">
                 Join Now
                 <i class='bx bx-right-arrow-alt'></i>
              </a>
@@ -149,7 +149,7 @@
                 <li>Smart Workout Plan</li>
                 <li>AT Home Workout</li>
              </ul>
-             <a href="#">
+             <a href="#" class="join-btn" data-plan="PRO Plan - ₹1200/month">
                 Join Now
                 <i class='bx bx-right-arrow-alt'></i>
              </a>
@@ -164,7 +164,7 @@
                 <li>AT Home Workout</li>
                 <li>Personal Training</li>
              </ul>
-             <a href="#">
+             <a href="#" class="join-btn" data-plan="PREMIUM Plan - ₹1500/month">
                 Join Now
                 <i class='bx bx-right-arrow-alt'></i>
              </a>
@@ -237,6 +237,80 @@
        &copy; Omkar Fitness 2026 - All Rights Reserved
    </p>
   </fotter>
+
+  <!-- Registration Form Modal -->
+  <div class="modal-overlay" id="formModal">
+    <div class="modal-box">
+
+      <div class="modal-header">
+        <h3>Join Us — <span id="modal-plan-title"></span></h3>
+        <button class="modal-close" id="closeModal"><i class='bx bx-x'></i></button>
+      </div>
+
+      <form class="register-form" id="registerForm">
+
+        <!-- Name -->
+        <div class="form-group">
+          <label for="fullName"><i class='bx bx-user'></i> Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required />
+        </div>
+
+        <!-- Gender -->
+        <div class="form-group">
+          <label><i class='bx bx-male-female'></i> Gender</label>
+          <div class="gender-options">
+            <label class="radio-label">
+              <input type="radio" name="gender" value="Male" required /> Male
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="gender" value="Female" /> Female
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="gender" value="Other" /> Other
+            </label>
+          </div>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+          <label for="phone"><i class='bx bx-phone'></i> Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" pattern="[0-9]{10}" maxlength="10" required />
+        </div>
+
+        <!-- Payment Option -->
+        <div class="form-group">
+          <label for="payment"><i class='bx bx-credit-card'></i> Payment Option</label>
+          <select id="payment" required>
+            <option value="" disabled selected>Select payment method</option>
+            <option value="UPI">UPI (GPay / PhonePe / Paytm)</option>
+            <option value="Card">Credit / Debit Card</option>
+            <option value="NetBanking">Net Banking</option>
+            <option value="Cash">Cash at Counter</option>
+          </select>
+        </div>
+
+        <!-- Selected Plan (read only) -->
+        <div class="form-group">
+          <label><i class='bx bx-receipt'></i> Selected Plan</label>
+          <input type="text" id="selectedPlan" readonly />
+        </div>
+
+        <button type="submit" class="form-submit-btn">
+          Confirm & Join <i class='bx bx-check-circle'></i>
+        </button>
+
+      </form>
+
+      <!-- Success Message -->
+      <div class="form-success" id="formSuccess">
+        <i class='bx bx-check-circle'></i>
+        <h3>Registration Successful!</h3>
+        <p>Thank you for joining <span id="successName"></span>.<br>We will contact you on your phone shortly.</p>
+        <button class="form-submit-btn" id="closeSuccess">Done</button>
+      </div>
+
+    </div>
+  </div>
 
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
