@@ -265,9 +265,8 @@ span {
 }
 
 .about-img img:hover {
-    transform: scale(1.01SS);
+    transform: scale(1.03);
     border: 2px solid var(--main-color);
-
 }
 
 .about-content .heading {
@@ -276,7 +275,7 @@ span {
 }
 
 .about-content {
-    padding: 0 3 rem;
+    padding: 0 3rem;
 }
 
 .about-content h2 {
@@ -432,6 +431,8 @@ span {
 /* Responsive Media Query */
 
 @media (max-width: 768px) {
+
+    /* Header */
     #menu-icon {
         display: block;
     }
@@ -459,16 +460,104 @@ span {
     .top-btn {
         display: none;
     }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 12rem;
+        gap: 3rem;
+    }
+
+    .home-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .home-content h3 {
+        font-size: 2.8rem;
+    }
+
+    .home-content span {
+        font-size: 2.8rem;
+    }
+
+    .home-img img {
+        width: 90vw;
+    }
+
+    /* Headings */
+    .heading {
+        font-size: 4rem;
+    }
+
+    /* Services */
+    .services-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* About */
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 90vw;
+    }
+
+    .about-content {
+        padding: 0 1rem;
+    }
+
+    .about-content h2 {
+        text-align: center;
+    }
+
+    /* Plans */
+    .plans-content {
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        height: auto;
+        padding: 30px;
+    }
+
+    /* Reviews */
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .review-item {
+        min-width: unset;
+        width: 100%;
+        padding: 20px 30px;
+        margin: 0;
+    }
+
+    /* Footer */
+    .fotter {
+        padding: 30px 1rem;
+    }
+
+    .fotter .social a {
+        width: 38px;
+        height: 38px;
+        line-height: 38px;
+        font-size: 20px;
+        margin: 0 6px;
+    }
 }
 
 /* Footer Section Code */
 
-.footer {
+.fotter {
     position: relative;
     bottom: 0;
     width: 100%;
     padding: 40px 0;
     background: var(--snd-bg-color);
+    text-align: center;
 }
 
 .fotter .social {
